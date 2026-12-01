@@ -4,7 +4,7 @@ class AppConstants {
   static const appVersion = '1.0.0';
   static const projectUrl = 'https://github.com/LanceHuang245/DecMa';
   static const userAgent = '$appName/$appVersion (+$projectUrl)';
-  static const codexClientVersion = '0.164.0';
+  static const codexClientVersion = '0.172.0';
   static const bybitMcpPackage = 'bybit-official-trading-server@latest';
   static const openWebSearchMcpPackage = 'open-websearch@latest';
 
