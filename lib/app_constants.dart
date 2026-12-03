@@ -1,10 +1,10 @@
 /// Centralizes identifiers and versions shared across the application.
 class AppConstants {
   static const appName = 'DecMa';
-  static const appVersion = '1.0.0';
+  static const appVersion = '0.0.1';
   static const projectUrl = 'https://github.com/LanceHuang245/DecMa';
   static const userAgent = '$appName/$appVersion (+$projectUrl)';
-  static const codexClientVersion = '0.172.0';
+  static const codexClientVersion = '0.173.0';
   static const bybitMcpPackage = 'bybit-official-trading-server@latest';
   static const openWebSearchMcpPackage = 'open-websearch@latest';
 
